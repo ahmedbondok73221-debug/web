@@ -1,0 +1,51 @@
+<html>
+   <head>
+<title>my form </title>
+   </head>
+<body>
+    <form> 
+<label> first name:</label>
+<input type="text" placeholder=" first name" required>
+  <br><br>
+  <label> last name:</label>
+<input type="text" placeholder= "last name" required>
+  <br><br>
+<label> email:</label>
+<input type="text" placeholder="enter your email" required>
+    <br><br>
+<label>Phone Number:</label>
+
+<input 
+    type="text" name="phone" placeholder="Enter Phone Number" maxlength="11"
+    pattern="[0-9]{11}"
+    inputmode="numeric"
+    oninput="this.value = this.value.replace(/[^0-9]/g, '')"
+    required>
+    <br><br>
+    <label> gender:</label>
+   
+    <input type="radio" name="gender" value="male" required> Male
+    <input type="radio" name="gender" value="female" required> Female
+    <br><br>
+<label> user id:</label>
+<input type="text" name="userid" maxlength="5" placeholder="Enter User ID"  required>
+<br><br>
+<label> intersting in:</label>
+  
+  <select>
+    <option value="swimming">swimming</option>
+    <option value="reading">reading</option>
+    <option value="programming">programming</option>
+    <option value="more">more</option>
+  </select>
+  <br><br>
+<label>GBA:</label>
+<input type="text" name="gba"  maxlength="4" max="4" max number="4" required>
+<br><br>
+<label>data of birth</label>
+<input type="date" name="data of birth"  required>
+</body>
+<button type="submit">submit</button>
+<button type="reset"> reset</button>
+</form>
+</html>
